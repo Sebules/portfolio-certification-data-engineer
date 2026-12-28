@@ -1,43 +1,45 @@
-# Portfolio Data Engineer
+# Portfolio Data Engineer - Sébastien ULESIE
 
-[Nom Prénom] présente ici des projets réalisés dans le cadre d’un parcours de formation en ingénierie des données. Les travaux couvrent l’analyse, la modélisation, l’ingestion, la transformation, la qualité, l’orchestration et la mise à disposition des données.
+Ici les projets réalisés dans le cadre du [parcours de formation en ingénierie des données d'Openclassrooms](https://openclassrooms.edu/fr/paths/1039-data-engineer) ([RNCP 39775](https://www.francecompetences.fr/recherche/rncp/39775/)). Les travaux couvrent l’analyse, la modélisation, l’ingestion, la transformation, la qualité, l’orchestration et la mise à disposition des données.
 
 ## Sommaire
 
 1. [Vue d’ensemble des projets](#vue-densemble-des-projets)
-2. [Projet 2 : Analyse des systèmes éducatifs](#projet-2-analyse-des-systèmes-éducatifs)
-3. [Projet 3 : DataImmo](#projet-3-dataimmo)
-4. [Projet 4 : Audit SuperSmartMarket](#projet-4-audit-supersmartmarket)
+2. [Projet 2 : Analyse exploratoire des données éducatives](#projet-2-analyse-exploratoire-des-données-éducatives)
+3. [Projet 3 : Analyse base de données SQL de données immobilières](#projet-3-analyse-base-de-données-sql-de-données-immobilières)
+4. [Projet 4 : Auditez un environnement de données](#projet-4-auditez-un-environnement-de-données)
 5. [Projet 5 : Migration de données de santé vers MongoDB](#projet-5-migration-de-données-de-santé-vers-mongodb)
-6. [Projet 6 : Prévision énergétique des bâtiments de Seattle](#projet-6-prévision-énergétique-des-bâtiments-de-seattle)
-7. [Projet 7 : Base NoSQL de locations courtes durées](#projet-7-base-nosql-de-locations-courtes-durées)
-8. [Projet 8 : Pipeline météo GreenCoop](#projet-8-pipeline-météo-greencoop)
-9. [Projet 9 : Pipeline temps réel de tickets InduTech](#projet-9-pipeline-temps-réel-de-tickets-indutech)
-10. [Projet 10 : Pipeline de vente BottleNeck](#projet-10-pipeline-de-vente-bottleneck)
-11. [Projet 11 : Assistant d’événements Puls-Events](#projet-11-assistant-dévénements-puls-events)
-12. [Projet 12 : Sport Data Solution](#projet-12-sport-data-solution)
-13. [Compétences transversales](#compétences-transversales)
-14. [Vue d’ensemble des technologies](#vue-densemble-des-technologies)
-15. [Conclusion](#conclusion)
+6. [Projet 6 : Anticipez les besoins en consommation de bâtiments](#projet-6-anticipez-les-besoins-en-consommation-de-bâtiments)
+7. [Projet 7 : Concevoir et analyser une base de données NoSQL](#projet-7-concevoir-et-analyser-une-base-de-données-nosql)
+8. [Projet 8 : Construire et testez une infrastructure de données](#projet-8-construire-et-testez-une-infrastructure-de-données)
+9. [Projet 9 : Gérez des tickets clients avec Redpanda et PySpark](#projet-9-gérez-des-tickets-clients-avec-redpanda-et-pyspark)
+10. [Projet 10 : Construire et tester une automatisation de transformation et analyse de données](#projet-10-construire-et-tester-une-automatisation-de-transformation-et-analyse-de-données)
+11. [Projet 11 : Développez un assistant pour la recommandation d'évènements culturels](#projet-11-développez-un-assistant-pour-la-recommandation-dévènements-culturels)
+12. [Projet 12 : Créez et automatisez une architecture de données](#projet-12-créez-et-automatisez-une-architecture-de-données)
+13. [Projet 13 : Passez un système IA du POC au MVP ](#projet-13-passez-un-système-ia-du-poc-au-mvp)
+14. [Compétences transversales](#compétences-transversales)
+15. [Vue d’ensemble des technologies](#vue-densemble-des-technologies)
+16. [Conclusion](#conclusion)
 
 ## Vue d’ensemble des projets
 
 | Projet | Sujet | Technologies principales | Dépôt |
 |:-|:-|:-|:-|
-| Projet 2 | Analyse exploratoire des données éducatives et classement de pays | Python, pandas, SciPy, Plotly | [lien à ajouter] |
-| Projet 3 | Base relationnelle immobilière et analyses territoriales | PostgreSQL, SQL, Python, PostGIS, Folium | [lien à ajouter] |
-| Projet 4 | Audit d’un cube OLAP et analyse d’écarts de chiffre d’affaires | SQL Server, Azure Analysis Services, PostgreSQL, SQL, Power BI | [lien à ajouter] |
-| Projet 5 | Nettoyage et migration d’un jeu de données santé vers MongoDB | Python, pandas, MongoDB, pytest, Docker | [lien à ajouter] |
-| Projet 6 | Prédiction de consommation énergétique et d’émissions de bâtiments | Python, scikit-learn, BentoML, Pydantic, Docker | [lien à ajouter] |
-| Projet 7 | Analyse et distribution de données de locations Paris et Lyon | MongoDB, PyMongo, Polars, Docker, Power BI | [lien à ajouter] |
-| Projet 8 | Ingestion et transformation de données météorologiques | Airbyte, PostgreSQL, dbt, AWS, Docker | [lien à ajouter] |
-| Projet 9 | Traitement temps réel de tickets clients | Redpanda, PySpark, Kafka, Parquet, Docker | [lien à ajouter] |
-| Projet 10 | Automatisation ETL et analyse des ventes de vin | Python, DuckDB, SQL, pytest, Kestra | [lien à ajouter] |
-| Projet 11 | Recherche augmentée pour les événements culturels parisiens | LangChain, FAISS, Streamlit, Ollama, Python | [lien à ajouter] |
-| Projet 12 | Pipeline RH et activités sportives | Redpanda, PostgreSQL, dbt, Kestra, Soda, Power BI | [lien à ajouter] |
+| Projet 2 | Analyse exploratoire des données éducatives et classement de pays | Python, pandas, SciPy, Plotly | [ICI](https://github.com/Sebules/Project_2_OpenClassrooms_Data_Engineer) |
+| Projet 3 | Base relationnelle immobilière et analyses territoriales | PostgreSQL, SQL, Python, PostGIS, Folium | [ICI](https://github.com/Sebules/Project_3_OpenClassrooms_Data_Engineer) |
+| Projet 4 | Audit d’un cube OLAP et analyse d’écarts de chiffre d’affaires | SQL Server, Azure Analysis Services, PostgreSQL, SQL, Power BI | [ICI](https://github.com/Sebules/Project_4_OpenClassrooms_Data_Engineer) |
+| Projet 5 | Nettoyage et migration d’un jeu de données santé vers MongoDB | Python, pandas, MongoDB, pytest, Docker | [ICI](https://github.com/Sebules/Project_5_OpenClassrooms_Data_Engineer) |
+| Projet 6 | Prédiction de consommation énergétique et d’émissions de bâtiments | Python, scikit-learn, BentoML, Pydantic, Docker | [ICI](https://github.com/Sebules/Project_6_OpenClassrooms_Data_Engineer) |
+| Projet 7 | Analyse et distribution de données de locations Paris et Lyon | MongoDB, PyMongo, Polars, Docker, Power BI | [ICI](https://github.com/Sebules/Project_7_OpenClassrooms_Data_Engineer) |
+| Projet 8 | Ingestion et transformation de données météorologiques | Airbyte, PostgreSQL, dbt, AWS, Docker | [ICI](https://github.com/Sebules/Project_8_OpenClassrooms_Data_Engineer) |
+| Projet 9 | Traitement temps réel de tickets clients | Redpanda, PySpark, Kafka, Parquet, Docker | [ICI](https://github.com/Sebules/Project_9_OpenClassrooms_Data_Engineer) |
+| Projet 10 | Automatisation ETL et analyse des ventes de vin | Python, DuckDB, SQL, pytest, Kestra | [ICI](https://github.com/Sebules/Project_10_OpenClassrooms_Data_Engineer) |
+| Projet 11 | Recherche augmentée pour les événements culturels parisiens | LangChain, FAISS, Streamlit, LLM, Python | [ICI](https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git) |
+| Projet 12 | Pipeline RH et activités sportives | Redpanda, PostgreSQL, dbt, Kestra, Soda, Power BI | [ICI](https://github.com/Sebules/Project_12_OpenClassrooms_Data_Engineer) |
+| Projet 13 | Passez un système IA du POC au MVP  | Projet Agile, services AWS, estimation de coût | [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data_Engineer) |
 
 
-## Projet 2 Analyse des systèmes éducatifs
+## Projet 2 Analyse exploratoire des données éducatives
 
 ### Contexte et objectif
 
@@ -75,9 +77,9 @@ Les distributions sont décrites comme asymétriques à droite. Après des tests
 
 Exploration de jeux de données tabulaires volumineux, nettoyage, enrichissement, filtrage métier, analyse de couverture, tests statistiques, sélection d’indicateurs, classement et visualisation géographique.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_2_OpenClassrooms_Data_Engineer)
 
-## Projet 3 DataImmo
+## Projet 3 Analyse base de données SQL de données immobilières
 
 ### Contexte et objectif
 
@@ -115,9 +117,9 @@ Extrait représentatif de la requête de prix moyen : `AVG(valeur / surface_carr
 
 Modélisation relationnelle, intégrité référentielle, préparation et chargement, SQL avec jointures et agrégations, analyses territoriales et représentation cartographique.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_3_OpenClassrooms_Data_Engineer)
 
-## Projet 4 Audit SuperSmartMarket
+## Projet 4 Auditez un environnement de données
 
 ### Contexte et objectif
 
@@ -153,7 +155,7 @@ Le rapprochement des dates de vente et d’insertion dans les logs fournit une p
 
 Audit de données, schéma en étoile, dictionnaire de données, prototypage SQL, reconstitution de logs, analyse d’écart, documentation et recommandations de contrôle.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_4_OpenClassrooms_Data_Engineer)
 
 ## Projet 5 Migration de données de santé vers MongoDB
 
@@ -184,9 +186,9 @@ Des tests d’intégrité du CSV, un test d’intégration qui compare le nombre
 
 Migration de données, nettoyage, validation de types et de règles métier, conception d’index, opérations CRUD, tests automatisés, conteneurisation et gestion des accès.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_5_OpenClassrooms_Data_Engineer)
 
-## Projet 6 Prévision énergétique des bâtiments de Seattle
+## Projet 6 Anticipez les besoins en consommation de bâtiments
 
 ### Contexte et objectif
 
@@ -223,9 +225,9 @@ Python 3.12, scikit-learn, pandas, NumPy, BentoML, Pydantic, Docker et AWS ECR.
 
 Préparation de données, validation croisée, comparaison et sélection de modèles, interprétation de variables, conception d’API de prédiction, validation de schéma et déploiement conteneurisé.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_6_OpenClassrooms_Data_Engineer)
 
-## Projet 7 Base NoSQL de locations courtes durées
+## Projet 7 Concevoir et analyser une base de données NoSQL
 
 ### Contexte et objectif
 
@@ -264,9 +266,9 @@ Exemple d’analyse par catégorie : logement entier, 85 733 annonces ; chambre 
 
 Modélisation documentaire, import et export JSON, requêtes d’agrégation, analyse descriptive, intégration BI, réplication et partitionnement de données.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_7_OpenClassrooms_Data_Engineer)
 
-## Projet 8 Pipeline météo GreenCoop
+## Projet 8 Construire et testez une infrastructure de données
 
 ### Contexte et objectif
 
@@ -284,7 +286,7 @@ Airbyte, hébergé sur EC2, charge PostgreSQL sur Amazon RDS. dbt transforme les
 
 ### Outils et technologies
 
-Airbyte, `abctl`, PostgreSQL, dbt Core, Docker, Amazon RDS, EC2, ECS Fargate, ECR, EventBridge Scheduler, Secrets Manager, IAM, CloudWatch et SageMaker comme exemple de consommateur.
+Airbyte (`abctl`), PostgreSQL, dbt Core, Docker, Amazon RDS, EC2, ECS Fargate, ECR, EventBridge Scheduler, Secrets Manager, IAM, CloudWatch et SageMaker comme exemple de consommateur.
 
 ### Résultats obtenus
 
@@ -302,13 +304,13 @@ Les tests comprennent `not_null`, `unique`, `relationships`, des valeurs accept�
 
 Ingestion multi-format, modélisation analytique, transformations ELT, tests, documentation et lignage, conteneurisation, services cloud et planification.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_8_OpenClassrooms_Data_Engineer)
 
-## Projet 9 Pipeline temps réel de tickets InduTech
+## Projet 9 Gérez des tickets clients avec Redpanda et PySpark
 
 ### Contexte et objectif
 
-Ce POC réalisé pour InduTech met en place un flux de tickets clients générés, validés, enrichis, agrégés par équipe et exportés pour analyse. 
+Ce POC réalisé pour InduTech, une entreprise venant de migrer vers AWS et Redpanda, met en place un flux de tickets clients générés, validés, enrichis, agrégés par équipe et exportés pour analyse. 
 
 ### Réalisations
 
@@ -341,9 +343,9 @@ Les règles d’enrichissement attribuent `Yes` ou `No` à `validTicket`, les co
 
 Production et consommation d’événements, parsing JSON, validation de schéma, transformations streaming, agrégation, checkpoints, stockage Parquet et déploiement conteneurisé.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_9_OpenClassrooms_Data_Engineer)
 
-## Projet 10 Pipeline de vente BottleNeck
+## Projet 10 Construire et tester une automatisation de transformation et analyse de données
 
 ### Contexte et objectif
 
@@ -380,9 +382,9 @@ Python, DuckDB, SQL, pandas, openpyxl, pytest, Kestra, Docker et Jupyter Noteboo
 
 Automatisation ETL, nettoyage générique et métier, contrôle de jointure, calculs analytiques, classification statistique, tests de qualité et orchestration de flux.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_10_OpenClassrooms_Data_Engineer)
 
-## Projet 11 Assistant d’événements Puls-Events
+## Projet 11 Développez un assistant pour la recommandation d'évènements culturels
 
 ### Contexte et objectif
 
@@ -400,7 +402,7 @@ Les événements issus d’Opendatasoft sont contrôlés puis sauvegardés en CS
 
 ### Outils et technologies
 
-Python, pandas, Shapely, Folium, LangChain, Sentence Transformers, `BAAI/bge-m3`, FAISS, Streamlit, Ollama et Mammouth.ai.
+Python, pandas, Shapely, Folium, LangChain, Sentence Transformers, `BAAI/bge-m3`, FAISS, Streamlit, LLM.
 
 ### Résultats obtenus
 
@@ -419,13 +421,13 @@ Le jeu conservé est limité aux événements parisiens. Les tests documentés v
 
 Collecte de données ouvertes, validation géographique, nettoyage textuel, embeddings, recherche vectorielle, conception de pipeline RAG, tests de données et interface de restitution.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git
 
-## Projet 12 Sport Data Solution
+## Projet 12 Créez et automatisez une architecture de données
 
 ### Contexte et objectif
 
-Sport Data Solution est un POC de pipeline RH et sportif destiné à étudier des avantages liés à l’activité physique des salariés et leur impact financier. Les activités Strava sont simulées dans le périmètre décrit.
+Il s'agit de créer pour l'entreprise Sport Data Solution un POC de pipeline RH et sportif destiné à étudier des avantages liés à l’activité physique des salariés et leur impact financier. Les activités Strava sont simulées dans le périmètre décrit.
 
 ### Réalisations
 
@@ -435,18 +437,18 @@ Sport Data Solution est un POC de pipeline RH et sportif destiné à étudier de
 
 ### Architecture et fonctionnement
 
-Les fichiers RH alimentent PostgreSQL `raw` via Kestra. Un producteur Python publie les activités simulées vers Redpanda. Des consommateurs écrivent les événements en base ou préparent des notifications Slack. dbt transforme les données vers `analytics`, puis Soda vérifie la qualité. Power BI présente les indicateurs ; Prometheus et Grafana suivent les métriques Kestra.
+Les fichiers RH alimentent PostgreSQL en schéma `raw` via Kestra. Un producteur Python publie les activités simulées vers Redpanda. Des consommateurs écrivent les événements en base ou préparent des notifications Slack. dbt transforme les données vers le schéma `analytics`, puis Soda vérifie la qualité. Power BI présente les indicateurs ; Prometheus et Grafana permettent de suivre les métriques Kestra.
 
 ### Outils et technologies
 
-Docker, Redpanda, PostgreSQL, Python, Kestra, dbt Core, Soda Core, Ollama, Slack, Google Maps Routes API, Prometheus, Grafana et Power BI.
+Docker, Redpanda, PostgreSQL, Python, Kestra, dbt Core, Soda Core, LLM, Slack, Google Maps Routes API, Prometheus, Grafana et Power BI.
 
 ### Résultats obtenus
 
 | Démonstration | Règle ou valeur documentée |
 |:-|:-|
 | Historique d’activités synthétiques initial | 10 000 activités sur 365 jours |
-| Génération simulée continue | 100 activités par jour dans la branche documentée |
+| Génération simulée continue | 100 activités par jour |
 | Avantage transport envisagé | 5 % du salaire annuel brut |
 | Seuil de trajet par marche ou course | 15 km |
 | Seuil de trajet par vélo, trottinette et autres modes actifs | 25 km |
@@ -459,8 +461,23 @@ Les seuils métier sont présentés comme paramètres ajustables.
 
 Ingestion événementielle, intégration de broker, modélisation analytique dbt, tests de qualité, orchestration, enrichissement géographique, gestion des accès et restitution BI.
 
-Dépôt GitHub : [lien à ajouter]
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_12_OpenClassrooms_Data_Engineer)
 
+## Projet 13 Passez un système IA du POC au MVP 
+
+### Contexte et objectif
+
+### Réalisations
+
+### Architecture et fonctionnement
+
+### Outils et technologies
+
+### Résultats obtenus
+
+### Compétences démontrées
+
+Dépôt GitHub : [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data_Engineer)
 
 ## Compétences transversales
 
