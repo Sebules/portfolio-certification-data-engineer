@@ -1,30 +1,31 @@
 # Portfolio Data Engineer - Sébastien ULESIE
 
-Ici les projets réalisés dans le cadre du [parcours de formation en ingénierie des données d'Openclassrooms](https://openclassrooms.edu/fr/paths/1039-data-engineer) ([RNCP 39775](https://www.francecompetences.fr/recherche/rncp/39775/)). Les travaux couvrent l’analyse, la modélisation, l’ingestion, la transformation, la qualité, l’orchestration et la mise à disposition des données.
+Ici les projets réalisés dans le cadre du [parcours de formation en ingénierie des données d'Openclassrooms](https://openclassrooms.edu/fr/paths/1039-data-engineer) ([RNCP 39775](https://www.francecompetences.fr/recherche/rncp/39775/)). Les travaux couvrent l’analyse, la modélisation, l’ingestion, la transformation, la qualité, l’orchestration, la mise à disposition des données et la gestion de projet.
 
 ## Sommaire
 
 1. [Vue d’ensemble des projets](#vue-densemble-des-projets)
 2. [Projet 2 : Analyse exploratoire des données éducatives](#projet-2-analyse-exploratoire-des-données-éducatives)
 3. [Projet 3 : Analyse base de données SQL de données immobilières](#projet-3-analyse-base-de-données-sql-de-données-immobilières)
-4. [Projet 4 : Auditez un environnement de données](#projet-4-auditez-un-environnement-de-données)
+4. [Projet 4 : Auditer un environnement de données](#projet-4-auditer-un-environnement-de-données)
 5. [Projet 5 : Migration de données de santé vers MongoDB](#projet-5-migration-de-données-de-santé-vers-mongodb)
-6. [Projet 6 : Anticipez les besoins en consommation de bâtiments](#projet-6-anticipez-les-besoins-en-consommation-de-bâtiments)
+6. [Projet 6 : Anticiper les besoins en consommation de bâtiments](#projet-6-anticiper-les-besoins-en-consommation-de-bâtiments)
 7. [Projet 7 : Concevoir et analyser une base de données NoSQL](#projet-7-concevoir-et-analyser-une-base-de-données-nosql)
-8. [Projet 8 : Construire et testez une infrastructure de données](#projet-8-construire-et-testez-une-infrastructure-de-données)
-9. [Projet 9 : Gérez des tickets clients avec Redpanda et PySpark](#projet-9-gérez-des-tickets-clients-avec-redpanda-et-pyspark)
+8. [Projet 8 : Construire et tester une infrastructure de données](#projet-8-construire-et-tester-une-infrastructure-de-données)
+9. [Projet 9 : Gérer des tickets clients avec Redpanda et PySpark](#projet-9-gérer-des-tickets-clients-avec-redpanda-et-pyspark)
 10. [Projet 10 : Construire et tester une automatisation de transformation et analyse de données](#projet-10-construire-et-tester-une-automatisation-de-transformation-et-analyse-de-données)
-11. [Projet 11 : Développez un assistant pour la recommandation d'évènements culturels](#projet-11-développez-un-assistant-pour-la-recommandation-dévènements-culturels)
-12. [Projet 12 : Créez et automatisez une architecture de données](#projet-12-créez-et-automatisez-une-architecture-de-données)
-13. [Projet 13 : Passez un système IA du POC au MVP ](#projet-13-passez-un-système-ia-du-poc-au-mvp)
+11. [Projet 11 : Développer un assistant pour la recommandation d'évènements culturels](#projet-11-développer-un-assistant-pour-la-recommandation-dévènements-culturels)
+12. [Projet 12 : Créer et automatiser une architecture de données](#projet-12-créer-et-automatiser-une-architecture-de-données)
+13. [Projet 13 : Passer un système IA du POC au MVP ](#projet-13-passer-un-système-ia-du-poc-au-mvp)
 14. [Compétences transversales](#compétences-transversales)
-15. [Vue d’ensemble des technologies](#vue-densemble-des-technologies)
-16. [Conclusion](#conclusion)
+15. [Valeur ajoutée](#valeur-ajoutée)
+16. [Vue d’ensemble des technologies](#vue-densemble-des-technologies)
+17. [Conclusion](#conclusion)
 
 ## Vue d’ensemble des projets
 
 | Projet | Sujet | Technologies principales | Dépôt |
-|:-|:-|:-|:-|
+|--|--|--|--|
 | Projet 2 | Analyse exploratoire des données éducatives et classement de pays | Python, pandas, SciPy, Plotly | [ICI](https://github.com/Sebules/Project_2_OpenClassrooms_Data_Engineer) |
 | Projet 3 | Base relationnelle immobilière et analyses territoriales | PostgreSQL, SQL, Python, PostGIS, Folium | [ICI](https://github.com/Sebules/Project_3_OpenClassrooms_Data_Engineer) |
 | Projet 4 | Audit d’un cube OLAP et analyse d’écarts de chiffre d’affaires | SQL Server, Azure Analysis Services, PostgreSQL, SQL, Power BI | [ICI](https://github.com/Sebules/Project_4_OpenClassrooms_Data_Engineer) |
@@ -34,9 +35,9 @@ Ici les projets réalisés dans le cadre du [parcours de formation en ingénieri
 | Projet 8 | Ingestion et transformation de données météorologiques | Airbyte, PostgreSQL, dbt, AWS, Docker | [ICI](https://github.com/Sebules/Project_8_OpenClassrooms_Data_Engineer) |
 | Projet 9 | Traitement temps réel de tickets clients | Redpanda, PySpark, Kafka, Parquet, Docker | [ICI](https://github.com/Sebules/Project_9_OpenClassrooms_Data_Engineer) |
 | Projet 10 | Automatisation ETL et analyse des ventes de vin | Python, DuckDB, SQL, pytest, Kestra | [ICI](https://github.com/Sebules/Project_10_OpenClassrooms_Data_Engineer) |
-| Projet 11 | Recherche augmentée pour les événements culturels parisiens | LangChain, FAISS, Streamlit, LLM, Python | [ICI](https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git) |
+| Projet 11 | Recherche augmentée (RAG) pour les événements culturels parisiens | LangChain, FAISS, Streamlit, LLM, Python | [ICI](https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git) |
 | Projet 12 | Pipeline RH et activités sportives | Redpanda, PostgreSQL, dbt, Kestra, Soda, Power BI | [ICI](https://github.com/Sebules/Project_12_OpenClassrooms_Data_Engineer) |
-| Projet 13 | Passez un système IA du POC au MVP  | Projet Agile, services AWS, estimation de coût | [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data_Engineer) |
+| Projet 13 | Projet de passage d'un système IA du POC au MVP déployable dans le cloud | Projet Agile, services AWS, estimation de coût | [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data_Engineer) |
 
 
 ## Projet 2 Analyse exploratoire des données éducatives
@@ -62,7 +63,7 @@ Python 3, Jupyter Notebook, pandas, NumPy, Matplotlib, Seaborn, SciPy, Plotly, G
 ### Résultats obtenus
 
 | Démonstration | Résultat source |
-|:-|:-|
+|--|--|
 | Taille de la table centrale EdStatsData | Environ 887 000 lignes |
 | Pays retenus après le filtrage | 131 |
 | Agrégats régionaux retirés | 26 |
@@ -102,7 +103,7 @@ Python, Jupyter, pandas, NumPy, GeoPandas, SQLAlchemy, PostgreSQL, SQL, SQL Powe
 ### Résultats obtenus
 
 | Indicateur documenté | Résultat |
-|:-|:-|
+|--|--|
 | Tables chargées | 19 régions, 109 départements, 3 125 communes |
 | Lignes de ventes et biens chargées | 34 169 pour chaque table |
 | Appartements vendus de janvier à juin 2020 | 31 378 |
@@ -119,7 +120,7 @@ Modélisation relationnelle, intégrité référentielle, préparation et charge
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_3_OpenClassrooms_Data_Engineer)
 
-## Projet 4 Auditez un environnement de données
+## Projet 4 Auditer un environnement de données
 
 ### Contexte et objectif
 
@@ -142,7 +143,7 @@ SQL Server, Azure Analysis Services, Power BI, PostgreSQL, SQL, SQL Power Archit
 ### Résultats obtenus
 
 | Vérification | Résultat consigné |
-|:-|:-|
+|--|--|
 | Chiffre d’affaires du 14 août 2024 | 284 243,88 € |
 | Premier montant observé | 275 186,59 € |
 | Écart entre les deux montants | 9 057,29 € |
@@ -188,7 +189,7 @@ Migration de données, nettoyage, validation de types et de règles métier, con
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_5_OpenClassrooms_Data_Engineer)
 
-## Projet 6 Anticipez les besoins en consommation de bâtiments
+## Projet 6 Anticiper les besoins en consommation de bâtiments
 
 ### Contexte et objectif
 
@@ -212,7 +213,7 @@ Python 3.12, scikit-learn, pandas, NumPy, BentoML, Pydantic, Docker et AWS ECR.
 ### Résultats obtenus
 
 | Démonstration | Élément documenté |
-|:-|:-|
+|--|--|
 | Cibles prédites | Consommation totale en kBtu et émissions totales en tonnes métriques de CO₂ |
 | Modèles comparés | `RandomForestRegressor`, `GradientBoostingRegressor` et `SVR` |
 | Modèle retenu pour les émissions | `RandomForestRegressor`, meilleure MAE moyenne et R² équivalent au Gradient Boosting |
@@ -250,7 +251,7 @@ Python, pandas, NumPy, Polars, MongoDB, PyMongo, MongoDB Compass, Docker et Powe
 ### Résultats obtenus
 
 | Mesure | Résultat documenté |
-|:-|:-|
+|--|--|
 | Annonces de Paris | 95 885 |
 | Annonces de Lyon | 9 973 |
 | Annonces combinées | 105 858 |
@@ -268,7 +269,7 @@ Modélisation documentaire, import et export JSON, requêtes d’agrégation, an
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_7_OpenClassrooms_Data_Engineer)
 
-## Projet 8 Construire et testez une infrastructure de données
+## Projet 8 Construire et tester une infrastructure de données
 
 ### Contexte et objectif
 
@@ -291,7 +292,7 @@ Airbyte (`abctl`), PostgreSQL, dbt Core, Docker, Amazon RDS, EC2, ECS Fargate, E
 ### Résultats obtenus
 
 | Vérification ou caractéristique | Résultat documenté |
-|:-|:-|
+|--|--|
 | Dernière exécution dbt indiquée | 26 tests exécutés, 0 échec |
 | Synchronisation Airbyte | Peut dépasser 6 minutes |
 | Planification du pipeline complet | Une exécution quotidienne à 7 h, fuseau Europe/Berlin |
@@ -306,7 +307,7 @@ Ingestion multi-format, modélisation analytique, transformations ELT, tests, do
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_8_OpenClassrooms_Data_Engineer)
 
-## Projet 9 Gérez des tickets clients avec Redpanda et PySpark
+## Projet 9 Gérer des tickets clients avec Redpanda et PySpark
 
 ### Contexte et objectif
 
@@ -369,7 +370,7 @@ Python, DuckDB, SQL, pandas, openpyxl, pytest, Kestra, Docker et Jupyter Noteboo
 ### Résultats obtenus
 
 | Démonstration | Résultat ou contrôle documenté |
-|:-|:-|
+|--|--|
 | Rapport de chiffre d’affaires | Classeur Excel avec les feuilles `CA_products` et `CA_global` |
 | Extractions par catégorie | `vins_premium.csv` et `vins_ordinaires.csv` |
 | Contrôle de calcul | Somme des chiffres d’affaires par produit comparée au chiffre d’affaires global |
@@ -384,7 +385,7 @@ Automatisation ETL, nettoyage générique et métier, contrôle de jointure, cal
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_10_OpenClassrooms_Data_Engineer)
 
-## Projet 11 Développez un assistant pour la recommandation d'évènements culturels
+## Projet 11 Développer un assistant pour la recommandation d'évènements culturels
 
 ### Contexte et objectif
 
@@ -423,7 +424,7 @@ Collecte de données ouvertes, validation géographique, nettoyage textuel, embe
 
 Dépôt GitHub : https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git
 
-## Projet 12 Créez et automatisez une architecture de données
+## Projet 12 Créer et automatiser une architecture de données
 
 ### Contexte et objectif
 
@@ -446,7 +447,7 @@ Docker, Redpanda, PostgreSQL, Python, Kestra, dbt Core, Soda Core, LLM, Slack, G
 ### Résultats obtenus
 
 | Démonstration | Règle ou valeur documentée |
-|:-|:-|
+|--|--|
 | Historique d’activités synthétiques initial | 10 000 activités sur 365 jours |
 | Génération simulée continue | 100 activités par jour |
 | Avantage transport envisagé | 5 % du salaire annuel brut |
@@ -463,49 +464,77 @@ Ingestion événementielle, intégration de broker, modélisation analytique dbt
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_12_OpenClassrooms_Data_Engineer)
 
-## Projet 13 Passez un système IA du POC au MVP 
+## Projet 13 Passer un système IA du POC au MVP 
 
 ### Contexte et objectif
 
+Puls-Events propose de découvrir et de suivre des événements culturels en temps réel. À la suite d'un POC de chatbot RAG, le projet consiste à concevoir le MVP d'un assistant de recommandation plus robuste, évolutif et mesurable, intégré à la plateforme web. Il s'agit d'une étude de conception et de gestion de projet : le MVP n'est pas encore développé.
+
 ### Réalisations
+
+- Définition des besoins, des cas d'usage, des storyboards et du périmètre du MVP : catalogue mis à jour chaque jour, réponses sourcées, mémoire conversationnelle, préférences utilisateur et gestion du consentement.
+- Constitution du backlog et planification en huit sprints, avec jalons.
+- Conception de l'architecture cible et comparaison de fournisseurs cloud par matrice de critères pondérés.
+- Estimation des coûts de réalisation et d'exploitation, avec une version complète et une version optimisée.
+- Identification des risques et des mesures de sécurité et de conformité RGPD.
 
 ### Architecture et fonctionnement
 
+L'API du chatbot constitue le seul point d'entrée public. Elle orchestre la recherche RAG, l'appel au modèle de langage et, si nécessaire, une recherche web. Les bases et les traitements sont placés dans un réseau privé, et les données personnelles sont séparées des données d'événements. PostgreSQL avec pgvector remplace les fichiers FAISS du POC. Un import quotidien d'OpenAgenda enchaîne tests, nettoyage et vectorisation, orchestrés par EventBridge Scheduler et Step Functions.
+
 ### Outils et technologies
+
+Méthode Agile (backlog, sprints, jalons). Technologies proposées pour le MVP : Python, Docker, PostgreSQL, pgvector, Amazon ECS avec Fargate, Amazon ECR, Amazon Bedrock, Bedrock Guardrails, EventBridge Scheduler, Step Functions, CloudWatch, X-Ray, Terraform et GitHub Actions.
 
 ### Résultats obtenus
 
+| Élément | Résultat ou estimation documentée |
+|--|--|
+| Product Backlog | 18 user stories et 3 tâches techniques, réparties en 8 épics. Disponible sous Notion. |
+| Planning prévisionnel | 8 sprints, du 4 janvier au 28 avril 2027 |
+| Architecture technique | déployable dans le cloud, réseau privé, sorties contrôlées |
+| Comparaison cloud | AWS, Azure, Google Cloud, OVHcloud, Scaleway |
+| Jalons prévus | Socle technique - fin sprint 1, MVP fonctionnel - fin sprint 4, conformité RGPD - fin sprint 6, mise en production - fin sprint 8 |
+| Estimation coût build et OPEX | 124 183 € HT (build) et 2 546 € HT par mois (OPEX) |
+| Optimisation coût build et OPEX | 102 647 € HT (build) et 1 797 € HT par mois (OPEX) |
+
+La version optimisée reporte le multilingue et l'analyse des tendances, réduit le pilotage et la réserve pour imprévus de 15 % à 10 % chacun, et prévoit un modèle moins coûteux avec des échanges plus courts. Les montants sont des estimations de conception.
+
 ### Compétences démontrées
+
+Cadrage de projet IA, gestion de projet Agile, conception d'architecture cloud, comparaison de fournisseurs, estimation budgétaire, analyse des risques et prise en compte du RGPD et de la sécurité.
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data_Engineer)
 
 ## Compétences transversales
 
 | Compétence | Projets où elle est démontrée |
-|:-|:-|
+|--|--|
 | Exploration et nettoyage de données | Projet 2, Projet 3, Projet 5, Projet 7, Projet 10, Projet 11 |
 | Modélisation relationnelle et analytique | Projet 3, Projet 4, Projet 8, Projet 10, Projet 12 |
 | Modélisation documentaire et NoSQL | Projet 5, Projet 7 |
 | SQL, requêtes et agrégations | Projet 3, Projet 4, Projet 8, Projet 10 |
-| Ingestion et migration | Projet 3, Projet 5, Projet 7, Projet 8, Projet 12, tickets InduTech |
-| Traitement événementiel et streaming | Projet 12, tickets InduTech |
+| Ingestion et migration | Projet 3, Projet 5, Projet 7, Projet 8, Projet 12, Projet 9 |
+| Traitement événementiel et streaming | Projet 12, Projet 9 |
 | Tests et qualité des données | Projet 5, Projet 8, Projet 10, Projet 11, Projet 12 |
 | Orchestration de workflows | Projet 5, Projet 8, Projet 10, Projet 12 |
-| Conteneurisation | Projet 5, Projet 6, Projet 7, Projet 8, Projet 10, Projet 12, tickets InduTech |
-| Cloud et services AWS | Projet 6, Projet 8 |
+| Conteneurisation | Projet 5, Projet 6, Projet 7, Projet 8, Projet 10, Projet 12, Projet 9 |
+| Cloud et services AWS | Projet 6, Projet 8, Projet 13 |
 | Analyse statistique et apprentissage automatique | Projet 2, Projet 6 |
-| Recherche vectorielle et RAG | Projet 11 |
+| Recherche vectorielle et RAG | Projet 11, Projet 13 |
 | Restitution et visualisation | Projet 2, Projet 3, Projet 4, Projet 7, Projet 10, Projet 12 |
 | Documentation et lignage | Projet 3, Projet 4, Projet 8, Projet 12 |
+| Cadrage et gestion de projet Agile | Projet 13 |
+| Estimation budgétaire et analyse des risques | Projet 13 |
 
-### Valeur ajoutée
+## Valeur ajoutée
 
-Les projets mettent en œuvre des chaînes de traitement documentées, depuis les sources jusqu’aux résultats exploitables. Ils associent contrôles de données aux traitements, illustrent des choix de modélisation adaptés aux usages et proposent des mécanismes de restitution ou d’export. Plusieurs travaux démontrent également l’orchestration, le streaming ou le déploiement conteneurisé, tandis que d’autres se concentrent sur l’analyse exploratoire, les contrôles SQL ou la recherche documentaire augmentée.
+Les projets mettent en œuvre des chaînes de traitement documentées, depuis les sources jusqu’aux résultats exploitables. Ils associent contrôles de données aux traitements, illustrent des choix de modélisation adaptés aux usages et proposent des mécanismes de restitution ou d’export. Plusieurs travaux démontrent également l’orchestration, le streaming ou le déploiement conteneurisé, tandis que d’autres se concentrent sur l’analyse exploratoire, les contrôles SQL ou la recherche documentaire augmentée. Le parcours comprend aussi une étude de conception qui prépare le passage d’un prototype d’intelligence artificielle à un produit utilisable par le public. Ce travail relie les choix techniques aux réalités d’un projet, en tenant compte des besoins des utilisateurs, du budget, du calendrier, des risques et de la protection des données personnelles.
 
 ## Vue d’ensemble des technologies
 
 | Catégorie | Technologies présentes dans les projets |
-|:-|:-|
+|--|--|
 | Langages et environnements | Python, SQL, Jupyter Notebook |
 | Traitement et analyse | pandas, NumPy, Polars, SciPy, scikit-learn |
 | Bases de données | PostgreSQL, MongoDB, DuckDB, SQL Server, FAISS |
@@ -519,4 +548,4 @@ Les projets mettent en œuvre des chaînes de traitement documentées, depuis le
 
 ## Conclusion
 
-Ce portfolio rassemble des réalisations couvrant la collecte, la préparation, la modélisation, la transformation, le contrôle et la diffusion de données. Les démonstrations vont de l’analyse SQL et des migrations NoSQL aux pipelines ELT et streaming, ainsi qu’à une API de prédiction et un assistant RAG. 
+Ce portfolio rassemble des réalisations couvrant la collecte, la préparation, la modélisation, la transformation, le contrôle et la diffusion de données. Les démonstrations vont de l’analyse SQL et des migrations NoSQL aux pipelines ELT et streaming, ainsi qu’à une API de prédiction et un assistant RAG. Il se termine par la conception d’un assistant de recommandation culturelle, pensé pour passer du prototype à un service en ligne sécurisé et suivi dans la durée. L’ensemble montre une progression qui part de la manipulation des données et mène jusqu’à la préparation d’un projet d’intelligence artificielle dans toutes ses dimensions, techniques, humaines et budgétaires.
