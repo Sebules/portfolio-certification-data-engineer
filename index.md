@@ -4,43 +4,58 @@ Ici les projets réalisés dans le cadre du [parcours de formation en ingénieri
 
 ## Sommaire
 
-1. [Vue d’ensemble des projets](#vue-densemble-des-projets)
-2. [Projet 2 : Analyse exploratoire des données éducatives](#projet-2-analyse-exploratoire-des-données-éducatives)
-3. [Projet 3 : Analyse base de données SQL de données immobilières](#projet-3-analyse-base-de-données-sql-de-données-immobilières)
-4. [Projet 4 : Auditer un environnement de données](#projet-4-auditer-un-environnement-de-données)
-5. [Projet 5 : Migration de données de santé vers MongoDB](#projet-5-migration-de-données-de-santé-vers-mongodb)
-6. [Projet 6 : Anticiper les besoins en consommation de bâtiments](#projet-6-anticiper-les-besoins-en-consommation-de-bâtiments)
-7. [Projet 7 : Concevoir et analyser une base de données NoSQL](#projet-7-concevoir-et-analyser-une-base-de-données-nosql)
-8. [Projet 8 : Construire et tester une infrastructure de données](#projet-8-construire-et-tester-une-infrastructure-de-données)
-9. [Projet 9 : Gérer des tickets clients avec Redpanda et PySpark](#projet-9-gérer-des-tickets-clients-avec-redpanda-et-pyspark)
-10. [Projet 10 : Construire et tester une automatisation de transformation et analyse de données](#projet-10-construire-et-tester-une-automatisation-de-transformation-et-analyse-de-données)
-11. [Projet 11 : Développer un assistant pour la recommandation d'évènements culturels](#projet-11-développer-un-assistant-pour-la-recommandation-dévènements-culturels)
-12. [Projet 12 : Créer et automatiser une architecture de données](#projet-12-créer-et-automatiser-une-architecture-de-données)
-13. [Projet 13 : Passer un système IA du POC au MVP ](#projet-13-passer-un-système-ia-du-poc-au-mvp)
-14. [Compétences transversales](#compétences-transversales)
-15. [Valeur ajoutée](#valeur-ajoutée)
-16. [Vue d’ensemble des technologies](#vue-densemble-des-technologies)
+1. [Vue d’ensemble des technologies](#vue-densemble-des-technologies)
+2. [Vue d’ensemble des projets](#vue-densemble-des-projets)
+3. [Projet 1 : Analyse exploratoire de données éducatives](#projet-1-analyse-exploratoire-de-données-éducatives)
+4. [Projet 2 : Analyse base de données SQL de données immobilières](#projet-2-analyse-base-de-données-sql-de-données-immobilières)
+5. [Projet 3 : Auditer un environnement de données](#projet-3-auditer-un-environnement-de-données)
+6. [Projet 4 : Migration de données de santé vers MongoDB](#projet-4-migration-de-données-de-santé-vers-mongodb)
+7. [Projet 5 : Anticiper les besoins en consommation de bâtiments](#projet-5-anticiper-les-besoins-en-consommation-de-bâtiments)
+8. [Projet 6 : Concevoir et analyser une base de données NoSQL](#projet-6-concevoir-et-analyser-une-base-de-données-nosql)
+9. [Projet 7 : Construire et tester une infrastructure de données](#projet-7-construire-et-tester-une-infrastructure-de-données)
+10. [Projet 8 : Gérer des tickets clients avec Redpanda et PySpark](#projet-8-gérer-des-tickets-clients-avec-redpanda-et-pyspark)
+11. [Projet 9 : Construire et tester une automatisation de transformation et analyse de données](#projet-9-construire-et-tester-une-automatisation-de-transformation-et-analyse-de-données)
+12. [Projet 10 : Développer un assistant pour la recommandation d'évènements culturels](#projet-10-développer-un-assistant-pour-la-recommandation-dévènements-culturels)
+13. [Projet 11 : Créer et automatiser une architecture de données](#projet-11-créer-et-automatiser-une-architecture-de-données)
+14. [Projet 12 : Passer un système IA du POC au MVP ](#projet-12-passer-un-système-ia-du-poc-au-mvp)
+15. [Compétences transversales](#compétences-transversales)
+16. [Valeur ajoutée](#valeur-ajoutée)
 17. [Conclusion](#conclusion)
+
+## Vue d’ensemble des technologies
+
+| Catégorie | Technologies présentes dans les projets |
+|--|--|
+| Langages et environnements | Python, SQL, Jupyter Notebook |
+| Traitement et analyse | pandas, NumPy, Polars, SciPy, scikit-learn |
+| Bases de données | PostgreSQL, MongoDB, DuckDB, SQL Server, FAISS |
+| Ingestion et streaming | Airbyte, Redpanda, Kafka, PySpark Structured Streaming |
+| Transformation et qualité | dbt, pytest, Soda Core, Pydantic |
+| Orchestration | Kestra, AWS EventBridge Scheduler |
+| Cloud et exécution | AWS RDS, EC2, ECS Fargate, ECR, Secrets Manager, CloudWatch, Docker |
+| Visualisation et exposition | Power BI, Plotly, Folium, Streamlit, BentoML |
+| Recherche augmentée et langage | LangChain, Sentence Transformers, Ollama, Mammouth.ai |
+| Géospatial | PostGIS, GeoPandas, Shapely, Google Maps Routes API |
 
 ## Vue d’ensemble des projets
 
 | Projet | Sujet | Technologies principales | Dépôt |
 |--|--|--|--|
-| Projet 2 | Analyse exploratoire des données éducatives et classement de pays | Python, pandas, SciPy, Plotly | [ICI](https://github.com/Sebules/Project_2_OpenClassrooms_Data_Engineer) |
-| Projet 3 | Base relationnelle immobilière et analyses territoriales | PostgreSQL, SQL, Python, PostGIS, Folium | [ICI](https://github.com/Sebules/Project_3_OpenClassrooms_Data_Engineer) |
-| Projet 4 | Audit d’un cube OLAP et analyse d’écarts de chiffre d’affaires | SQL Server, Azure Analysis Services, PostgreSQL, SQL, Power BI | [ICI](https://github.com/Sebules/Project_4_OpenClassrooms_Data_Engineer) |
-| Projet 5 | Nettoyage et migration d’un jeu de données santé vers MongoDB | Python, pandas, MongoDB, pytest, Docker | [ICI](https://github.com/Sebules/Project_5_OpenClassrooms_Data_Engineer) |
-| Projet 6 | Prédiction de consommation énergétique et d’émissions de bâtiments | Python, scikit-learn, BentoML, Pydantic, Docker | [ICI](https://github.com/Sebules/Project_6_OpenClassrooms_Data_Engineer) |
-| Projet 7 | Analyse et distribution de données de locations Paris et Lyon | MongoDB, PyMongo, Polars, Docker, Power BI | [ICI](https://github.com/Sebules/Project_7_OpenClassrooms_Data_Engineer) |
-| Projet 8 | Ingestion et transformation de données météorologiques | Airbyte, PostgreSQL, dbt, AWS, Docker | [ICI](https://github.com/Sebules/Project_8_OpenClassrooms_Data_Engineer) |
-| Projet 9 | Traitement temps réel de tickets clients | Redpanda, PySpark, Kafka, Parquet, Docker | [ICI](https://github.com/Sebules/Project_9_OpenClassrooms_Data_Engineer) |
-| Projet 10 | Automatisation ETL et analyse des ventes de vin | Python, DuckDB, SQL, pytest, Kestra | [ICI](https://github.com/Sebules/Project_10_OpenClassrooms_Data_Engineer) |
-| Projet 11 | Recherche augmentée (RAG) pour les événements culturels parisiens | LangChain, FAISS, Streamlit, LLM, Python | [ICI](https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git) |
-| Projet 12 | Pipeline RH et activités sportives | Redpanda, PostgreSQL, dbt, Kestra, Soda, Power BI | [ICI](https://github.com/Sebules/Project_12_OpenClassrooms_Data_Engineer) |
-| Projet 13 | Projet de passage d'un système IA du POC au MVP déployable dans le cloud | Projet Agile, services AWS, estimation de coût | [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data_Engineer) |
+| Projet 1 | Analyse exploratoire des données éducatives et classement de pays | Python, pandas, SciPy, Plotly | [ICI](https://github.com/Sebules/Project_2_OpenClassrooms_Data_Engineer) |
+| Projet 2 | Base relationnelle immobilière et analyses territoriales | PostgreSQL, SQL, Python, PostGIS, Folium | [ICI](https://github.com/Sebules/Project_3_OpenClassrooms_Data_Engineer) |
+| Projet 3 | Audit d’un cube OLAP et analyse d’écarts de chiffre d’affaires | SQL Server, Azure Analysis Services, PostgreSQL, SQL, Power BI | [ICI](https://github.com/Sebules/Project_4_OpenClassrooms_Data_Engineer) |
+| Projet 4 | Nettoyage et migration d’un jeu de données santé vers MongoDB | Python, pandas, MongoDB, pytest, Docker | [ICI](https://github.com/Sebules/Project_5_OpenClassrooms_Data_Engineer) |
+| Projet 5 | Prédiction de consommation énergétique et d’émissions de bâtiments | Python, scikit-learn, BentoML, Pydantic, Docker | [ICI](https://github.com/Sebules/Project_6_OpenClassrooms_Data_Engineer) |
+| Projet 6 | Analyse et distribution de données de locations Paris et Lyon | MongoDB, PyMongo, Polars, Docker, Power BI | [ICI](https://github.com/Sebules/Project_7_OpenClassrooms_Data_Engineer) |
+| Projet 7 | Ingestion et transformation de données météorologiques | Airbyte, PostgreSQL, dbt, AWS, Docker | [ICI](https://github.com/Sebules/Project_8_OpenClassrooms_Data_Engineer) |
+| Projet 8 | Traitement temps réel de tickets clients | Redpanda, PySpark, Kafka, Parquet, Docker | [ICI](https://github.com/Sebules/Project_9_OpenClassrooms_Data_Engineer) |
+| Projet 9 | Automatisation ETL et analyse des ventes de vin | Python, DuckDB, SQL, pytest, Kestra | [ICI](https://github.com/Sebules/Project_10_OpenClassrooms_Data_Engineer) |
+| Projet 10 | Recherche augmentée (RAG) pour les événements culturels parisiens | LangChain, FAISS, Streamlit, LLM, Python | [ICI](https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git) |
+| Projet 11 | Pipeline RH et activités sportives | Redpanda, PostgreSQL, dbt, Kestra, Soda, Power BI | [ICI](https://github.com/Sebules/Project_12_OpenClassrooms_Data_Engineer) |
+| Projet 12 | Projet de passage d'un système IA du POC au MVP déployable dans le cloud | Projet Agile, services AWS, estimation de coût | [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data_Engineer) |
 
 
-## Projet 2 Analyse exploratoire des données éducatives
+## Projet 1 Analyse exploratoire de données éducatives
 
 ### Contexte et objectif
 
@@ -80,7 +95,7 @@ Exploration de jeux de données tabulaires volumineux, nettoyage, enrichissement
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_2_OpenClassrooms_Data_Engineer)
 
-## Projet 3 Analyse base de données SQL de données immobilières
+## Projet 2 Analyse base de données SQL de données immobilières
 
 ### Contexte et objectif
 
@@ -120,7 +135,7 @@ Modélisation relationnelle, intégrité référentielle, préparation et charge
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_3_OpenClassrooms_Data_Engineer)
 
-## Projet 4 Auditer un environnement de données
+## Projet 3 Auditer un environnement de données
 
 ### Contexte et objectif
 
@@ -158,7 +173,7 @@ Audit de données, schéma en étoile, dictionnaire de données, prototypage SQL
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_4_OpenClassrooms_Data_Engineer)
 
-## Projet 5 Migration de données de santé vers MongoDB
+## Projet 4 Migration de données de santé vers MongoDB
 
 ### Contexte et objectif
 
@@ -189,7 +204,7 @@ Migration de données, nettoyage, validation de types et de règles métier, con
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_5_OpenClassrooms_Data_Engineer)
 
-## Projet 6 Anticiper les besoins en consommation de bâtiments
+## Projet 5 Anticiper les besoins en consommation de bâtiments
 
 ### Contexte et objectif
 
@@ -228,7 +243,7 @@ Préparation de données, validation croisée, comparaison et sélection de mod�
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_6_OpenClassrooms_Data_Engineer)
 
-## Projet 7 Concevoir et analyser une base de données NoSQL
+## Projet 6 Concevoir et analyser une base de données NoSQL
 
 ### Contexte et objectif
 
@@ -269,7 +284,7 @@ Modélisation documentaire, import et export JSON, requêtes d’agrégation, an
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_7_OpenClassrooms_Data_Engineer)
 
-## Projet 8 Construire et tester une infrastructure de données
+## Projet 7 Construire et tester une infrastructure de données
 
 ### Contexte et objectif
 
@@ -307,7 +322,7 @@ Ingestion multi-format, modélisation analytique, transformations ELT, tests, do
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_8_OpenClassrooms_Data_Engineer)
 
-## Projet 9 Gérer des tickets clients avec Redpanda et PySpark
+## Projet 8 Gérer des tickets clients avec Redpanda et PySpark
 
 ### Contexte et objectif
 
@@ -346,7 +361,7 @@ Production et consommation d’événements, parsing JSON, validation de schéma
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_9_OpenClassrooms_Data_Engineer)
 
-## Projet 10 Construire et tester une automatisation de transformation et analyse de données
+## Projet 9 Construire et tester une automatisation de transformation et analyse de données
 
 ### Contexte et objectif
 
@@ -385,7 +400,7 @@ Automatisation ETL, nettoyage générique et métier, contrôle de jointure, cal
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_10_OpenClassrooms_Data_Engineer)
 
-## Projet 11 Développer un assistant pour la recommandation d'évènements culturels
+## Projet 10 Développer un assistant pour la recommandation d'évènements culturels
 
 ### Contexte et objectif
 
@@ -424,7 +439,7 @@ Collecte de données ouvertes, validation géographique, nettoyage textuel, embe
 
 Dépôt GitHub : https://github.com/Sebules/Project_11_OpenClassrooms_Data_Engineer.git
 
-## Projet 12 Créer et automatiser une architecture de données
+## Projet 11 Créer et automatiser une architecture de données
 
 ### Contexte et objectif
 
@@ -464,7 +479,7 @@ Ingestion événementielle, intégration de broker, modélisation analytique dbt
 
 Dépôt GitHub : [ICI](https://github.com/Sebules/Project_12_OpenClassrooms_Data_Engineer)
 
-## Projet 13 Passer un système IA du POC au MVP 
+## Projet 12 Passer un système IA du POC au MVP 
 
 ### Contexte et objectif
 
@@ -510,41 +525,27 @@ Dépôt GitHub : [ICI](https://github.com/Sebules/Project_13_OpenClassrooms_Data
 
 | Compétence | Projets où elle est démontrée |
 |--|--|
-| Exploration et nettoyage de données | Projet 2, Projet 3, Projet 5, Projet 7, Projet 10, Projet 11 |
-| Modélisation relationnelle et analytique | Projet 3, Projet 4, Projet 8, Projet 10, Projet 12 |
-| Modélisation documentaire et NoSQL | Projet 5, Projet 7 |
-| SQL, requêtes et agrégations | Projet 3, Projet 4, Projet 8, Projet 10 |
-| Ingestion et migration | Projet 3, Projet 5, Projet 7, Projet 8, Projet 12, Projet 9 |
-| Traitement événementiel et streaming | Projet 12, Projet 9 |
-| Tests et qualité des données | Projet 5, Projet 8, Projet 10, Projet 11, Projet 12 |
-| Orchestration de workflows | Projet 5, Projet 8, Projet 10, Projet 12 |
-| Conteneurisation | Projet 5, Projet 6, Projet 7, Projet 8, Projet 10, Projet 12, Projet 9 |
-| Cloud et services AWS | Projet 6, Projet 8, Projet 13 |
-| Analyse statistique et apprentissage automatique | Projet 2, Projet 6 |
-| Recherche vectorielle et RAG | Projet 11, Projet 13 |
-| Restitution et visualisation | Projet 2, Projet 3, Projet 4, Projet 7, Projet 10, Projet 12 |
-| Documentation et lignage | Projet 3, Projet 4, Projet 8, Projet 12 |
-| Cadrage et gestion de projet Agile | Projet 13 |
-| Estimation budgétaire et analyse des risques | Projet 13 |
+| Exploration et nettoyage de données | Projet 1, Projet 2, Projet 4, Projet 6, Projet 11, Projet 10 |
+| Modélisation relationnelle et analytique | Projet 2, Projet 3, Projet 7, Projet 9, Projet 11 |
+| Modélisation documentaire et NoSQL | Projet 4, Projet 6 |
+| SQL, requêtes et agrégations | Projet 2, Projet 3, Projet 7, Projet 9 |
+| Ingestion et migration | Projet 2, Projet 4, Projet 6, Projet 7, Projet 11, Projet 8 |
+| Traitement événementiel et streaming | Projet 11, Projet 8 |
+| Tests et qualité des données | Projet 4, Projet 7, Projet 9, Projet 10, Projet 11 |
+| Orchestration de workflows | Projet 4, Projet 7, Projet 9, Projet 11 |
+| Conteneurisation | Projet 4, Projet 5, Projet 6, Projet 7, Projet 9, Projet 11, Projet 8 |
+| Cloud et services AWS | Projet 5, Projet 7, Projet 12 |
+| Analyse statistique et apprentissage automatique | Projet 1, Projet 5 |
+| Recherche vectorielle et RAG | Projet 10, Projet 12 |
+| Restitution et visualisation | Projet 1, Projet 2, Projet 3, Projet 6, Projet 9, Projet 11 |
+| Documentation et lignage | Projet 2, Projet 3, Projet 7, Projet 11 |
+| Cadrage et gestion de projet Agile | Projet 12 |
+| Estimation budgétaire et analyse des risques | Projet 12 |
 
 ## Valeur ajoutée
 
 Les projets mettent en œuvre des chaînes de traitement documentées, depuis les sources jusqu’aux résultats exploitables. Ils associent contrôles de données aux traitements, illustrent des choix de modélisation adaptés aux usages et proposent des mécanismes de restitution ou d’export. Plusieurs travaux démontrent également l’orchestration, le streaming ou le déploiement conteneurisé, tandis que d’autres se concentrent sur l’analyse exploratoire, les contrôles SQL ou la recherche documentaire augmentée. Le parcours comprend aussi une étude de conception qui prépare le passage d’un prototype d’intelligence artificielle à un produit utilisable par le public. Ce travail relie les choix techniques aux réalités d’un projet, en tenant compte des besoins des utilisateurs, du budget, du calendrier, des risques et de la protection des données personnelles.
 
-## Vue d’ensemble des technologies
-
-| Catégorie | Technologies présentes dans les projets |
-|--|--|
-| Langages et environnements | Python, SQL, Jupyter Notebook |
-| Traitement et analyse | pandas, NumPy, Polars, SciPy, scikit-learn |
-| Bases de données | PostgreSQL, MongoDB, DuckDB, SQL Server, FAISS |
-| Ingestion et streaming | Airbyte, Redpanda, Kafka, PySpark Structured Streaming |
-| Transformation et qualité | dbt, pytest, Soda Core, Pydantic |
-| Orchestration | Kestra, AWS EventBridge Scheduler |
-| Cloud et exécution | AWS RDS, EC2, ECS Fargate, ECR, Secrets Manager, CloudWatch, Docker |
-| Visualisation et exposition | Power BI, Plotly, Folium, Streamlit, BentoML |
-| Recherche augmentée et langage | LangChain, Sentence Transformers, Ollama, Mammouth.ai |
-| Géospatial | PostGIS, GeoPandas, Shapely, Google Maps Routes API |
 
 ## Conclusion
 
